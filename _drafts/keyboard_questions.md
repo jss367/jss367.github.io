@@ -1,7 +1,3 @@
-how do you scroll down in google docs?
-
-
-
 how to click first google link - use vimium - hit "f"
 
 there's no left arrow button on the command line
@@ -20,10 +16,20 @@ jump to end?
 
 delete in both directions?
 
-
-
-how to make an event on google calendar?
-
 copy and paste URL
 
 i'm in system settings, don't i still have to scroll down? If I keep typing it jumps. even if i remove focus
+
+## Shortcuts that I find helpful
+
+Vimium-c works great for Chrome
+
+## Things that I haven't found a great solution for yet:
+
+- Scrolling down in google docs
+
+Focusing on text window in T3 Code
+
+how to make an event on google calendar?
+
+- What to do for things that aren't browser? Like Obsidian. You can do page up and page down here, but it isn't as good. Maybe adding vim keybindings here would be good.
