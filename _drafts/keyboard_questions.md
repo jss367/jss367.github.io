@@ -28,8 +28,8 @@ Vimium-c works great for Chrome
 
 - Scrolling down in google docs
 
-Focusing on text window in T3 Code
+Focusing on text window in T3 Code. However, it seems like you don't necessarily need to do this. You can just start typing and it works.
 
 how to make an event on google calendar?
 
-- What to do for things that aren't browser? Like Obsidian. You can do page up and page down here, but it isn't as good. Maybe adding vim keybindings here would be good.
+- What to do for things that aren't browser? Like Obsidian. You can do page up and page down here, but it isn't as good. Maybe adding vim keybindings here would be good. The other option here is is to do Cmd + E to enter reader mode.
