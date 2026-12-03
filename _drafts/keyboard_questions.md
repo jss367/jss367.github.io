@@ -32,6 +32,8 @@ First, you have to make sure you turn on keyboard settings.
 
 * Switching to a new repo: ⌘T → type the repo name → Return
 * Pulling: ⇧⌘P
+* Commit: ⌘Return
+* Push ⌘P
 
 ## Shortcuts that I find helpful
 
