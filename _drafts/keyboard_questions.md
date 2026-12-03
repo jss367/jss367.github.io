@@ -24,6 +24,8 @@ i'm in system settings, don't i still have to scroll down? If I keep typing it j
 
 First, you have to make sure you turn on keyboard settings.
 
+Settings ⚙️ → See all settings → General → Keyboard shortcuts on → Save Changes.
+
 * j and k to move between emails from the main page
 * e to archive the email
 * `#` to delete the email, whether it's opened or just selected in the main view
