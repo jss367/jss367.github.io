@@ -20,6 +20,13 @@ copy and paste URL
 
 i'm in system settings, don't i still have to scroll down? If I keep typing it jumps. even if i remove focus
 
+## Navigating gmail
+
+First, you have to make sure you turn on keyboard settings.
+
+* j and k to move between emails from the main page
+* e to archive the email
+
 ## Shortcuts that I find helpful
 
 Vimium-c works great for Chrome
