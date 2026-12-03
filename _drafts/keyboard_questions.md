@@ -26,6 +26,12 @@ First, you have to make sure you turn on keyboard settings.
 
 * j and k to move between emails from the main page
 * e to archive the email
+* `#` to delete the email, whether it's opened or just selected in the main view
+
+## Navigating Github Desktop
+
+* Switching to a new repo: ⌘T → type the repo name → Return
+* Pulling: ⇧⌘P
 
 ## Shortcuts that I find helpful
 
