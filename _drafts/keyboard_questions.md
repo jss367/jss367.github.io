@@ -33,9 +33,17 @@ Settings ⚙️ → See all settings → General → Keyboard shortcuts on → S
 ## Navigating Github Desktop
 
 * Switching to a new repo: ⌘T → type the repo name → Return
+* Push ⌘P
 * Pulling: ⇧⌘P
 * Commit: ⌘Return
-* Push ⌘P
+
+
+
+## Navigating Slack
+
+Press **Cmd+Shift+A** (Ctrl+Shift+A on Windows/Linux) to open All unreads, or use **Option+Shift+Down** to jump to the next unread channel in the sidebar (Alt+Shift+Down on Windows/Linux).
+
+Cmd+K also works. Open the switcher with nothing typed and Slack lists your unread channels first.
 
 ## Shortcuts that I find helpful
 
