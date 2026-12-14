@@ -41,6 +41,7 @@ Settings ⚙️ → See all settings → General → Keyboard shortcuts on → S
 
 ## Navigating Slack
 
+* cmd + J to jump to latest messages within a channel
 Press **Cmd+Shift+A** (Ctrl+Shift+A on Windows/Linux) to open All unreads, or use **Option+Shift+Down** to jump to the next unread channel in the sidebar (Alt+Shift+Down on Windows/Linux).
 
 Cmd+K also works. Open the switcher with nothing typed and Slack lists your unread channels first.
