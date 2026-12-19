@@ -26,23 +26,29 @@ First, you have to make sure you turn on keyboard settings.
 
 Settings ⚙️ → See all settings → General → Keyboard shortcuts on → Save Changes.
 
-* j and k to move between emails from the main page
-* e to archive the email
-* `#` to delete the email, whether it's opened or just selected in the main view
+- j and k to move between emails from the main page
+- e to archive the email
+- `#` to delete the email, whether it's opened or just selected in the main view
+
+You can update gmail:
+
+Open [Gmail Advanced Settings](https://mail.google.com/mail/u/0/#settings/advanced).
+Enable **Custom keyboard shortcuts** and click **Save Changes**.
+Go to the new **Keyboard Shortcuts** tab in Settings.
+Find **Delete** and change `#` to `t`.
+Click **Save Changes**.
 
 ## Navigating Github Desktop
 
-* Switching to a new repo: ⌘T → type the repo name → Return
-* Push ⌘P
-* Pulling: ⇧⌘P
-* Commit: ⌘Return
-
-
+- Switching to a new repo: ⌘T → type the repo name → Return
+- Push ⌘P
+- Pulling: ⇧⌘P
+- Commit: ⌘Return
 
 ## Navigating Slack
 
-* cmd + J to jump to latest messages within a channel
-Press **Cmd+Shift+A** (Ctrl+Shift+A on Windows/Linux) to open All unreads, or use **Option+Shift+Down** to jump to the next unread channel in the sidebar (Alt+Shift+Down on Windows/Linux).
+- cmd + J to jump to latest messages within a channel
+  Press **Cmd+Shift+A** (Ctrl+Shift+A on Windows/Linux) to open All unreads, or use **Option+Shift+Down** to jump to the next unread channel in the sidebar (Alt+Shift+Down on Windows/Linux).
 
 Cmd+K also works. Open the switcher with nothing typed and Slack lists your unread channels first.
 
